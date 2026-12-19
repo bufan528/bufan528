@@ -1,6 +1,6 @@
 <div align="center">
 
-# 步凡 · Bufan
+# bufan
 
 **软件工程 · 合肥工业大学（2025–2029）**
 
