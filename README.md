@@ -1,29 +1,108 @@
-# Hi，我是 bufan528 👋
+<div align="center">
 
-> 独立开发者。专注 **AI 长期记忆 / 个人知识管理** 与 **DeepSeek Harness (DSH) 插件生态**，也做 Android 与音频分析。
+# 步凡 · Bufan
 
-## 正在做
+**软件工程 · 合肥工业大学（2025–2029）**
 
-**[DSH Memory Vault · 长期记忆](https://github.com/bufan528/dsh-longterm-memory)** — 给 DeepSeek Harness 用的本地长期记忆插件。记忆是磁盘上的 Markdown（Obsidian 兼容），索引可重建；带检索实验台、记忆图谱、召回追踪、QQ/微信接入与伙伴中心。MIT · TypeScript。
+后端开发 / AI Agent 工程 · `TypeScript` · `Node.js` · `Python`
 
-- npm：`dsh-longterm-memory`（月下载 4k+）
-- 已收录于 DSH Plugin Market / dsh.works 社区目录
+[![Email](https://img.shields.io/badge/Email-bufan410425@gmail.com-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:bufan410425@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-bufan528-181717?style=flat-square&logo=github)](https://github.com/bufan528)
 
-## 其他作品
+</div>
 
-| 项目 | 一句话 |
+---
+
+## 关于我
+
+- **后端开发与系统构建**：熟悉 Node.js、TypeScript、Python；在个人项目中实践过 API 设计、业务逻辑拆分、数据持久化、文件处理与异常管理，能围绕需求完成从设计、实现到测试验证的完整流程。
+- **数据处理与可靠性意识**：有 Python 网页数据采集、批量采集系统维护与数据清洗预处理的实习经历；注重输入校验、数据一致性、任务队列、超时控制、异常恢复与自动化测试。
+- **AI 应用与 Agent 工程**：自主设计并开发研究 Agent、长期记忆插件与大模型音频分析应用，实践过模型 API 集成、工具调用、上下文管理与本地数据管理。
+
+## 经历
+
+**安徽爱股科技有限公司** · 实习 · `2026.08 – 2026.09`
+
+- **Python 网页数据采集**：按业务需求编写与维护采集脚本，从不同企业官网页面结构提取信息，批量获取与汇总，支持企业信息资料的持续更新。
+- **批量采集系统维护**：使用蓝天采集器搭建、配置和维护采集任务，按目标网站结构配置规则与字段，检查采集结果与任务运行情况。
+- **数据清洗与预处理**：统一整理采集输出，处理字段格式不一致、重复记录、缺失信息与无效内容，提升数据完整性、一致性与可用性。
+- **数据整理与业务支持**：将采集结果整理为结构化数据资料，支持后续查询、业务使用与数据分析。
+
+## 项目
+
+### 四维声乐 · 基于音频信号处理与大模型的智能演唱分析系统
+`2025.12 – 2026.02` · [4d-music](https://github.com/bufan528/4d-music)
+
+集音频上传、演唱特征提取、参考音频对齐、评分分析与 AI 点评于一体的应用。
+
+- **后端 API**：基于 Express 实现音频上传、分析任务提交、健康检查、版本查询与排行榜接口，对文件、歌曲 ID、昵称与请求参数做校验。
+- **音频算法**：FFmpeg 转码 + YIN 音高检测 + FFT 频谱分析 + DTW 动态时间规整，完成用户演唱与参考音频的对齐、特征提取及评分。
+- **任务隔离**：Node.js Worker Threads 执行转码、音高提取与 DTW 对齐，配合任务队列、长度限制与超时终止。
+- **大模型集成**：对接兼容 OpenAI SDK 的模型接口生成诊断与改进建议；环境变量管理配置，设置调用超时。
+- **安全与部署**：文件大小限制、可选 Token 鉴权、CORS 配置、敏感日志脱敏；Dockerfile / Docker Compose 部署。
+- **奖项**：中国国际大学生创新创业大赛银奖；2026“挑战杯”大学生创业计划竞赛校级三等奖。
+
+### 天查 Tiancha · 面向一级市场投研的研究 Agent
+`2026.09 – 至今` · [tiancha](https://github.com/bufan528/tiancha)
+
+面向一级市场投资研究场景的 Agent 系统：整合行业知识沉淀、研究缺口识别、研究优先级排序、调研规划与报告生成。
+
+- **Agent 主流程**：统一命令行入口，模型按语义选择工具而非关键词路由；交互模式与单轮问答共享同一套 Agent 装配逻辑。
+- **领域模型与持久化**：基于 SQLite 构建行业、研究问题、信息需求、研究缺口、信息池、研究状态、来源与论据等模型，支持来源追溯与幂等处理。
+- **研究工作流**：串联材料导入、知识沉淀、缺口识别、优先级计算、调研计划与报告快照；规则与策略版本可追溯。
+- **权限与边界**：方法论候选版本 + 人工审批；模型可提修改建议，但不能自行激活方法论或替研究者确认研究对象。
+- **工程质量**：建立覆盖 Agent、领域模型、材料处理与状态流转的自动化测试体系。
+
+### DSH Memory Vault · 面向 Agent 的本地长期记忆插件
+`2026.09 – 2026.10`（持续维护）· [dsh-longterm-memory](https://github.com/bufan528/dsh-longterm-memory)
+
+为 DeepSeek Harness 开发的本地长期记忆插件：以 Obsidian 兼容的 Markdown 为记忆事实源，结合索引、检索、上下文注入与记忆管理。
+
+- **存储与检索**：Markdown + YAML Frontmatter 存储结构与可重建索引；提供记忆搜索、读取、保存、删除工具，支持按类型、状态、标签检索。
+- **上下文管理**：长期记忆检索与提示词组装结合，词法相关性排序，Token 预算与条目数量限制控制注入规模。
+- **生命周期**：低置信度待确认、重复内容合并、矛盾信息并存；侧边栏管理界面覆盖检索、详情、批量管理、收件箱与配置。
+- **可靠性**：原子文件替换、文件锁、校验和并发检测、持久化日志发件箱与幂等恢复。
+- **隐私与验证**：本地存储，拦截凭据类敏感内容，限制本地 RPC 管理接口访问边界；MIT · TypeScript · npm 月下载 4k+。
+
+### CampusLink · Windows 校园网自动连接助手
+`2026.10 – 至今` · [campuslink](https://github.com/bufan528/campuslink)
+
+将校园网 Web 认证流程封装为 Windows 桌面应用，支持状态检测、手动认证、可选自动重连、系统托盘与开机自启。
+
+- **模块化设计**：按认证适配、网络探测、业务编排、配置管理、凭据管理与 UI 拆分；支持图形界面、只读检测与命令行诊断。
+- **状态与重连**：区分未连接 / 需要认证 / 认证失败 / 互联网不可用；指数退避、失败次数上限与可即时停止的后台重连。
+- **系统集成**：Windows 凭据管理器保存可选凭据，当前用户注册表配置开机自启，PySide6 实现桌面窗口与托盘。
+- **安全与异常**：校验门户配置，密码不落明文配置或日志，敏感请求信息脱敏，区分提交成功与真实联网。
+- **测试与打包**：Pytest + 本地 Mock HTTP + Qt offscreen 测试；PyInstaller 构建 Windows 可执行程序。
+
+### 推免智策 · 大学生保研资格评估与升学规划智能体
+`2026.08 – 2026.10`
+
+基于大模型 + 动态信息检索 + 确定性规则校验的保研规划系统。
+
+- **Agent Workflow**：星火平台多阶段流程（资料输入、政策检索、资格规则校验、规划报告生成），条件分支与节点编排。
+- **RAG 与多源检索**：联网检索 + 本地知识库，整理不同院校招生要求、成绩门槛与政策条件；引入来源、年份与适用范围核对。
+- **个性化评估**：围绕专业排名、绩点、英语成绩、科研论文与竞赛经历设计竞争力分析，大模型语义理解结合确定性规则校验。
+- **Prompt 与结构化输出**：分阶段提示词与输出模板，生成评估结论、政策依据、竞争优势、风险提示与行动建议。
+- **奖项**：2026 科大讯飞 AI 开发者大赛星火杯赛道三等奖。
+
+## 技能
+
+| 方向 | 内容 |
 | --- | --- |
-| **[goalday-local-android](https://github.com/bufan528/goalday-local-android)** | 本地离线的目标管理与手账 Android 应用（Kotlin + Compose） |
-| **[4d-music](https://github.com/bufan528/4d-music)** | 四维声乐：DSP + 大模型的实时演唱分析（音准 / 节奏 / 稳定性 / 情感） |
-| **[dsh-qqbot-merge](https://github.com/bufan528/dsh-qqbot-merge)** | DSH QQ 机器人维护分支：连续消息合并 + 同轮单条回复修订 |
-| **[mimo-context-insight](https://github.com/bufan528/mimo-context-insight)** | 小米 MiMo Desktop 的本地 Token / 会话观测插件 |
-| **[xunyun-jingchuan](https://github.com/bufan528/xunyun-jingchuan)** | 寻韵泾川：泾县非遗（宣纸/宣笔/油布伞）文化小程序 |
+| 语言 | TypeScript / JavaScript、Python、Kotlin、SQL |
+| 后端 | Node.js、Express、SQLite、REST API、Worker Threads、Docker |
+| AI 应用 | LLM API 集成、工具调用、Agent 工作流、RAG、Prompt 工程、长期记忆 |
+| 数据 | 网页采集、数据清洗与预处理、FFT / YIN / DTW 音频信号处理 |
+| 工程 | 自动化测试（Vitest / Pytest）、CI、PyInstaller、Git |
 
-## 技术栈
+## 荣誉
 
-`TypeScript / Node.js` · `Kotlin / Jetpack Compose` · `Python` · `React` · `微信小程序`
+- 中国国际大学生创新创业大赛 **银奖**
+- 2026“挑战杯”大学生创业计划竞赛 **校级三等奖**
+- 2026 科大讯飞 AI 开发者大赛星火杯赛道 **三等奖**
 
-## 找到我
+## 联系
 
-- GitHub Issues：优先在对应仓库提 issue（48 小时内回复）
-- 其他联系方式：`[待补充]`
+- 邮箱：[bufan410425@gmail.com](mailto:bufan410425@gmail.com)
+- GitHub：[@bufan528](https://github.com/bufan528)
